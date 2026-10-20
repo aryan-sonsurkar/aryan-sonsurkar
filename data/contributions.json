@@ -1,95 +1,11 @@
 {
   "username": "aryan-sonsurkar",
-  "fetched_at": "2026-10-08T13:14:41.727286+00:00",
-  "total_contributions": 827,
-  "active_days": 176,
-  "first_date": "2025-10-05",
-  "last_date": "2026-10-08",
+  "fetched_at": "2026-10-20T14:42:17.339454+00:00",
+  "total_contributions": 882,
+  "active_days": 187,
+  "first_date": "2025-10-19",
+  "last_date": "2026-10-20",
   "records": [
-    {
-      "date": "2025-10-05",
-      "contribution_count": 0,
-      "intensity": 0,
-      "weekday": 0
-    },
-    {
-      "date": "2025-10-06",
-      "contribution_count": 0,
-      "intensity": 0,
-      "weekday": 1
-    },
-    {
-      "date": "2025-10-07",
-      "contribution_count": 0,
-      "intensity": 0,
-      "weekday": 2
-    },
-    {
-      "date": "2025-10-08",
-      "contribution_count": 0,
-      "intensity": 0,
-      "weekday": 3
-    },
-    {
-      "date": "2025-10-09",
-      "contribution_count": 0,
-      "intensity": 0,
-      "weekday": 4
-    },
-    {
-      "date": "2025-10-10",
-      "contribution_count": 0,
-      "intensity": 0,
-      "weekday": 5
-    },
-    {
-      "date": "2025-10-11",
-      "contribution_count": 0,
-      "intensity": 0,
-      "weekday": 6
-    },
-    {
-      "date": "2025-10-12",
-      "contribution_count": 0,
-      "intensity": 0,
-      "weekday": 0
-    },
-    {
-      "date": "2025-10-13",
-      "contribution_count": 0,
-      "intensity": 0,
-      "weekday": 1
-    },
-    {
-      "date": "2025-10-14",
-      "contribution_count": 0,
-      "intensity": 0,
-      "weekday": 2
-    },
-    {
-      "date": "2025-10-15",
-      "contribution_count": 0,
-      "intensity": 0,
-      "weekday": 3
-    },
-    {
-      "date": "2025-10-16",
-      "contribution_count": 0,
-      "intensity": 0,
-      "weekday": 4
-    },
-    {
-      "date": "2025-10-17",
-      "contribution_count": 0,
-      "intensity": 0,
-      "weekday": 5
-    },
-    {
-      "date": "2025-10-18",
-      "contribution_count": 0,
-      "intensity": 0,
-      "weekday": 6
-    },
     {
       "date": "2025-10-19",
       "contribution_count": 0,
@@ -2210,15 +2126,87 @@
     },
     {
       "date": "2026-10-07",
-      "contribution_count": 0,
-      "intensity": 0,
+      "contribution_count": 4,
+      "intensity": 2,
       "weekday": 3
     },
     {
       "date": "2026-10-08",
+      "contribution_count": 6,
+      "intensity": 3,
+      "weekday": 4
+    },
+    {
+      "date": "2026-10-09",
       "contribution_count": 0,
       "intensity": 0,
+      "weekday": 5
+    },
+    {
+      "date": "2026-10-10",
+      "contribution_count": 2,
+      "intensity": 1,
+      "weekday": 6
+    },
+    {
+      "date": "2026-10-11",
+      "contribution_count": 1,
+      "intensity": 1,
+      "weekday": 0
+    },
+    {
+      "date": "2026-10-12",
+      "contribution_count": 4,
+      "intensity": 2,
+      "weekday": 1
+    },
+    {
+      "date": "2026-10-13",
+      "contribution_count": 8,
+      "intensity": 3,
+      "weekday": 2
+    },
+    {
+      "date": "2026-10-14",
+      "contribution_count": 9,
+      "intensity": 3,
+      "weekday": 3
+    },
+    {
+      "date": "2026-10-15",
+      "contribution_count": 6,
+      "intensity": 3,
       "weekday": 4
+    },
+    {
+      "date": "2026-10-16",
+      "contribution_count": 4,
+      "intensity": 2,
+      "weekday": 5
+    },
+    {
+      "date": "2026-10-17",
+      "contribution_count": 0,
+      "intensity": 0,
+      "weekday": 6
+    },
+    {
+      "date": "2026-10-18",
+      "contribution_count": 0,
+      "intensity": 0,
+      "weekday": 0
+    },
+    {
+      "date": "2026-10-19",
+      "contribution_count": 10,
+      "intensity": 4,
+      "weekday": 1
+    },
+    {
+      "date": "2026-10-20",
+      "contribution_count": 1,
+      "intensity": 1,
+      "weekday": 2
     }
   ]
 }

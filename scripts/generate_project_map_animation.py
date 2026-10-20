@@ -35,22 +35,23 @@ C_DIM = (110, 122, 150)
 C_STAR = (255, 255, 255)
 
 # (name, x, y, size, color) - constellation nodes
-# Order = most active right now first (Sep 2026): Fixly beta + ModCodes M164
+# Order = most active right now first (Oct 2026): Fixly 1.0.15, ArsPDF, ModCodes 0.2.0
 PROJECTS = [
-    ("Fixly-Desktop", 150, 90, 5, C_CYAN),
-    ("ModCode IDE", 330, 60, 4, C_PURPLE),
-    ("Portfolio", 520, 80, 4, C_GREEN),
-    ("Fixly-Updates", 690, 110, 4, C_CYAN),
-    ("InkSpace", 790, 180, 4, C_PURPLE),
-    ("SmartPark DBMS", 700, 250, 4, C_GREEN),
-    ("git-system", 500, 240, 4, C_CYAN),
-    ("weekly-leetcode", 320, 210, 4, C_PURPLE),
-    ("Hack 2k26", 140, 200, 4, C_GREEN),
-    ("Full-Stack Journey", 250, 300, 3, C_CYAN),
+    ("Fixly-Desktop", 140, 95, 5, C_CYAN),
+    ("ArsPDF", 330, 62, 5, C_GREEN),
+    ("ModCode IDE", 500, 100, 4, C_PURPLE),
+    ("Portfolio", 680, 70, 4, C_GREEN),
+    ("Fixly-Updates", 770, 155, 4, C_CYAN),
+    ("InkSpace", 560, 175, 4, C_PURPLE),
+    ("weekly-leetcode", 330, 165, 4, C_PURPLE),
+    ("git-system", 140, 190, 4, C_CYAN),
+    ("Hack 2k26", 250, 265, 4, C_GREEN),
+    ("SmartPark DBMS", 470, 285, 4, C_GREEN),
+    ("Full-Stack Journey", 700, 265, 3, C_CYAN),
 ]
 
 # Route that a cursor visits (project indices), forming a "flight path"
-ROUTE = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 0]
+ROUTE = list(range(len(PROJECTS))) + [0]
 
 
 def find_font(size: int, bold: bool = False):
