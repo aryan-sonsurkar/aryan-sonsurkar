@@ -27,7 +27,8 @@ Every project here is a waypoint in a flight plan I'm still writing. Dec 2025 wa
 | **Jul–Aug 2026** | Built **[Fixly](https://github.com/aryan-sonsurkar/Fixly-Desktop)** with 2 teammates — AI-powered academic OS (Tauri v2 + React/TS + FastAPI + Supabase + Ollama). Assignments, AI assistant, deadlines, PDF analysis, focus tools. 15-day beta with 7 student testers. Team: Aryan (Founder/Product), Aarya Nawar (Testing), Hiba Mujawar (Marketing). |
 | **Aug 2026** | Day 35–38: 3D interactive portfolio ([arssystem.vercel.app](https://arssystem.vercel.app)) — a living district instead of a resume. Mobile overhaul, perf cuts, SEO fixes. Revised DSA + DBMS for Sem 3 (90%+ goal) + weekly LeetCode in C. |
 | **Sep 2026** | Internship done — now **Founder of Fixly**, full-time on the beta. Fixly v1.0.1 — signed auto-updater via `Fixly-Updates`, per-user Ollama selection, dashboard/calendar/auth fixes. ModCodes M159–M164 — AdSense, consent/privacy, usage limits, hydration fixes. Opened Fixly Beta + launched on Product Hunt. 1,099 followers on LinkedIn, building in public. |
-| **Oct 2026** | Shipped **[ArsPDF](https://github.com/aryan-sonsurkar/ARSPDF)** — free browser-first PDF toolkit: 9 tools live, all processing in-browser, no accounts or uploads. Fixly **v1.0.10 → v1.0.15** — assignment creation + deadline fixes, v1.0.11 tester docs, LFS installer + `Fixly-Updates` release, password auth + Google OAuth completion, focus sessions with guided practice, strict mypy 136→0, circuit logo icons. ModCodes **post-M164 → v0.2.0** — canonical/sitemap/robots fixes, ad-free deployments, precache + release runbook, zip export/import with zip-slip guards, per-task usage receipts, local Ollama link from the deployed site. Portfolio landing upgrade + a11y/OG/PWA/security-header pass. Started `weekly-leetcode` (Remove Element, Valid Parentheses) + AI learning in `Full-Stack-Dev-Journey`. 882 contributions, 187 active days. |
+| **Oct 2026** | Shipped **[ArsPDF](https://github.com/aryan-sonsurkar/ARSPDF)** — free browser-first PDF toolkit: 9 tools live, all processing in-browser, no accounts or uploads. Fixly **v1.0.10 → v1.0.15** — assignment creation + deadline fixes, v1.0.11 tester docs, LFS installer + `Fixly-Updates` release, password auth + Google OAuth completion, focus sessions with guided practice, strict mypy 136→0, circuit logo icons. ModCodes **post-M164 → v0.2.0** — canonical/sitemap/robots fixes, ad-free deployments, precache + release runbook, zip export/import with zip-slip guards, per-task usage receipts, local Ollama link from the deployed site. Portfolio landing upgrade + a11y/OG/PWA/security-header pass. Started `weekly-leetcode` (Remove Element, Valid Parentheses) + AI learning in `Full-Stack-Dev-Journey`. |
+| **Nov 2026** | **Crossed 1,000 contributions.** Launched **[AURA-OS](https://github.com/aryan-sonsurkar/AURA-OS)** — multi-user AI operations workspace (Next.js 14 + Supabase, 15 database domains with RLS, approval-gated AURA PRIME orchestrator) recorded at Stage 1 production. Shipped **[ARSYT](https://github.com/aryan-sonsurkar/ARSYT)** — ClipFree local podcast-to-shorts studio + free Instagram Reel publishing through the official Graph API. **AI-From-Scratch** reached Day 9 — neural nets, LLMs and agents built from first principles. |
 
 ---
 
@@ -52,6 +53,10 @@ Every project here is a waypoint in a flight plan I'm still writing. Dec 2025 wa
 **[ModCode IDE](https://github.com/aryan-sonsurkar/mod-codes-ide)** — My Next.js journey in public (Day 33 → M164 and beyond), built AI-assisted. AI accelerates drafting; I own architecture, debugging, and every shipped line. The real learning is in production hardening: SSR/hydration, App Router, consent/privacy, release automation. **Oct 2026:** v0.1.0 launch package → **v0.2.0**, workspace zip export/import with zip-slip guards, per-task usage receipts, local Ollama link from the deployed site, canonical/sitemap/robots fixes, precache + release runbook. Live at mod-codes-ide.vercel.app.
 
 **[Portfolio](https://arssystem.vercel.app)** — Interactive 3D district, not a resume. Each building is a chapter. Next.js + Three.js + React. **Oct 2026:** landing upgrade (LinkedIn-sourced about/education/highlights, hero glow, progress bar) + a11y pass (zoom/main/skip/mute), OG/PWA icons, security headers — on top of the Sep 2026 mobile overhaul.
+
+**[AURA-OS](https://github.com/aryan-sonsurkar/AURA-OS)** — Multi-user AI operations workspace: departments, projects, tasks, activity logging and an agent/integration catalogue on Next.js 14 + Supabase. AURA PRIME plans but cannot execute without a recorded operator approval bound to the exact action — honest by design. Stage 1 live in production.
+
+**[ARSYT](https://github.com/aryan-sonsurkar/ARSYT)** — Content engine on my machine: ClipFree turns a podcast episode into vertical shorts (Whisper transcription, highlight picks, kinetic captions, FFmpeg render) and publishes Reels free through the official Instagram Graph API. Local-only, no paid API.
 
 **Kaevron Technologies (3-month internship, completed)** — Kokanam Marketplace (admin, brands, pagination, security), EDP website rebuild, client deployments. Production taught me: UI is 30%, debugging/deploy/auth/DB is 70%. Best Performer of June 2026.
 
@@ -99,7 +104,7 @@ Every project here is a waypoint in a flight plan I'm still writing. Dec 2025 wa
 </p>
 
 <p align="center">
-  <sub>882 contributions across 187 active days · 37 repos · 9 stars · Updated Oct 20, 2026. Regenerated automatically every week.</sub>
+  <sub>1,007 contributions across 213 active days · 53 repos (39 public) · 9 stars · Updated Nov 19, 2026. Regenerated automatically every week.</sub>
 </p>
 
 ---
