@@ -28,7 +28,7 @@ Every project here is a waypoint in a flight plan I'm still writing. Dec 2025 wa
 | **Aug 2026** | Day 35–38: 3D interactive portfolio ([arssystem.vercel.app](https://arssystem.vercel.app)) — a living district instead of a resume. Mobile overhaul, perf cuts, SEO fixes. Revised DSA + DBMS for Sem 3 (90%+ goal) + weekly LeetCode in C. |
 | **Sep 2026** | Internship done — now **Founder of Fixly**, full-time on the beta. Fixly v1.0.1 — signed auto-updater via `Fixly-Updates`, per-user Ollama selection, dashboard/calendar/auth fixes. ModCodes M159–M164 — AdSense, consent/privacy, usage limits, hydration fixes. Opened Fixly Beta + launched on Product Hunt. 1,099 followers on LinkedIn, building in public. |
 | **Oct 2026** | Shipped **[ArsPDF](https://github.com/aryan-sonsurkar/ARSPDF)** — free browser-first PDF toolkit: 9 tools live, all processing in-browser, no accounts or uploads. Fixly **v1.0.10 → v1.0.15** — assignment creation + deadline fixes, v1.0.11 tester docs, LFS installer + `Fixly-Updates` release, password auth + Google OAuth completion, focus sessions with guided practice, strict mypy 136→0, circuit logo icons. ModCodes **post-M164 → v0.2.0** — canonical/sitemap/robots fixes, ad-free deployments, precache + release runbook, zip export/import with zip-slip guards, per-task usage receipts, local Ollama link from the deployed site. Portfolio landing upgrade + a11y/OG/PWA/security-header pass. Started `weekly-leetcode` (Remove Element, Valid Parentheses) + AI learning in `Full-Stack-Dev-Journey`. |
-| **Nov 2026** | **Crossed 1,000 contributions.** Launched **[AURA-OS](https://github.com/aryan-sonsurkar/AURA-OS)** — multi-user AI operations workspace (Next.js 14 + Supabase, 15 database domains with RLS, approval-gated AURA PRIME orchestrator) recorded at Stage 1 production. Shipped **[ARSYT](https://github.com/aryan-sonsurkar/ARSYT)** — ClipFree local podcast-to-shorts studio + free Instagram Reel publishing through the official Graph API. **AI-From-Scratch** reached Day 9 — neural nets, LLMs and agents built from first principles. |
+| **Nov 2026** | **Crossed 1,000 contributions.** Launched **[AURA-OS](https://github.com/aryan-sonsurkar/AURA-OS)** — multi-user AI operations workspace (Next.js 14 + Supabase, 15 database domains with RLS, approval-gated AURA PRIME orchestrator) recorded at Stage 1 production. Shipped **[ARSYT](https://github.com/aryan-sonsurkar/ARSYT)** — ClipFree local podcast-to-shorts studio + free Instagram Reel publishing through the official Graph API. **AI-From-Scratch** reached Day 9 — neural nets, LLMs and agents built from first principles. Started **[Shadow of the Grimoire](https://github.com/aryan-sonsurkar/ShadowOfTheGrimoire)** — an original dark-fantasy Roblox action RPG in Luau (server-authoritative combat, procedural Aetheria blockout). |
 
 ---
 
@@ -57,6 +57,8 @@ Every project here is a waypoint in a flight plan I'm still writing. Dec 2025 wa
 **[AURA-OS](https://github.com/aryan-sonsurkar/AURA-OS)** — Multi-user AI operations workspace: departments, projects, tasks, activity logging and an agent/integration catalogue on Next.js 14 + Supabase. AURA PRIME plans but cannot execute without a recorded operator approval bound to the exact action — honest by design. Stage 1 live in production.
 
 **[ARSYT](https://github.com/aryan-sonsurkar/ARSYT)** — Content engine on my machine: ClipFree turns a podcast episode into vertical shorts (Whisper transcription, highlight picks, kinetic captions, FFmpeg render) and publishes Reels free through the official Instagram Graph API. Local-only, no paid API.
+
+**[Shadow of the Grimoire](https://github.com/aryan-sonsurkar/ShadowOfTheGrimoire)** — Original dark-fantasy action RPG for Roblox, built in Luau with Rojo + Rokit. Fluid action movement, sword & magic combat, faction quests, boss fights, server-authoritative progression — starting with the Aetheria Magic Kingdom blockout (~1,600 × 1,600 studs). Design doc, architecture, roadmap and testing docs all in-repo.
 
 **Kaevron Technologies (3-month internship, completed)** — Kokanam Marketplace (admin, brands, pagination, security), EDP website rebuild, client deployments. Production taught me: UI is 30%, debugging/deploy/auth/DB is 70%. Best Performer of June 2026.
 
@@ -104,7 +106,7 @@ Every project here is a waypoint in a flight plan I'm still writing. Dec 2025 wa
 </p>
 
 <p align="center">
-  <sub>1,007 contributions across 213 active days · 53 repos (39 public) · 9 stars · Updated Nov 19, 2026. Regenerated automatically every week.</sub>
+  <sub>1,015 contributions across 215 active days · 54 repos (39 public) · 9 stars · Updated Dec 1, 2026. Regenerated automatically every week.</sub>
 </p>
 
 ---
